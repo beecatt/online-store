@@ -47,7 +47,7 @@ npm run seed
 curl http://localhost:3000/health
 ```
 
-Swagger: [https://building-materials-98ep.onrender.com/api/docs](https://online-store-1-j1vu.onrender.com/api/docs)
+Swagger: [https://online-store-1-j1vu.onrender.com/api/docs](https://online-store-1-j1vu.onrender.com/api/docs)
 
 Контейнер приложения собирается в три стадии и запускается от пользователя `node`.
 
